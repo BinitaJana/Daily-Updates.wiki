@@ -1,4 +1,4 @@
-Corporate videos are undoubtedly one of the most crucial weapons in your marketing arsenal. Have you already recorded your clips and about to send them for editing? Well, editing is a big deal when it comes to the most impactful presentation in this fierce competitive environ. Thus, it would be better to leave it to a professional video editing service. There is no dearth of editing services around but the catch is that not all can promise you the desired quality.
+Corporate videos are undoubtedly one of the most crucial weapons in your marketing arsenal. Have you already recorded your clips and about to send them for editing? Well, editing is a big deal when it comes to the most impactful presentation in this fierce competitive environ. Thus, it would be better to leave it to a professional [video editing service](https://www.viddedit.com/). There is no dearth of editing services around but the catch is that not all can promise you the desired quality.
 But don’t sweat- here are some points to guide you while you are looking for a credible video editing company.
 
 # 1.	Search around
